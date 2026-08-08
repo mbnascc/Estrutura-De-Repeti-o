@@ -1,3 +1,4 @@
+
 .caixa
 {
 
@@ -7,5 +8,16 @@
     font-size: 70px;
     margin: 16px;
     text-align: center;
-    
+}
+
+.caixa-nome {
+
+    width: 500px;
+    height: 100px;
+    background-color: rgb(66, 104, 148);
+    font-size: 64px;
+    margin: 16px;
+    text-align: center;
+    border-radius: 10px;
+
 }

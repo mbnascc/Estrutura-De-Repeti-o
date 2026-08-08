@@ -3,14 +3,18 @@
 const botaoCriar = document . getElementById ('criar')
 
 function criarCaixa (numero) { 
+ const caixaContainer = document .createElement ('div')
 
-    const caixaContainer = document .createElement ('div')
     const caixaNumero = document .createElement ('div')
-
-    caixa.className = 'caixa'
+    caixaNumero.className = 'caixa-numero'
     caixaNumero.textContent = numero
 
-    caixaContainer.append(caixa)
+const caixaNome = document.createElement('div')
+caixaNome.className = 'caixa-nome'
+caixaNome .textContent = 'Aluno - ' + numero
+
+
+    caixaContainer.append(caixaNumero, caixaNome)
     return caixaContainer
 }
 
@@ -22,7 +26,7 @@ function adicionarCaixa () {
         container.append (caixa)
     }
 
-    
+
 
 }
 
